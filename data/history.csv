@@ -157,3 +157,5 @@ timestamp,deadline,model,total,before_deadline,after_deadline,unknown_delivery,s
 2026-12-07T17:09:32.331Z,2026-12-31,suv,66,29,37,0,json
 2026-12-08T05:43:15.160Z,2026-12-31,coupe,14,8,6,0,json
 2026-12-08T05:43:15.160Z,2026-12-31,suv,69,30,39,0,json
+2026-12-08T22:28:09.352Z,2026-12-31,coupe,13,8,5,0,json
+2026-12-08T22:28:09.352Z,2026-12-31,suv,70,35,35,0,json
