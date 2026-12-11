@@ -2,19 +2,18 @@
 
 | Model | Before deadline | After | Unknown | Total | Change |
 |---|---|---|---|---|---|
-| [Polestar 4 Coupe](https://www.polestar.com/no/stock-cars/polestar-4-coupe/) | **7** | 5 | 0 | 12 | – |
+| [Polestar 4 Coupe](https://www.polestar.com/no/stock-cars/polestar-4-coupe/) | **6** | 5 | 0 | 11 | – |
 | [Polestar 4 SUV](https://www.polestar.com/no/stock-cars/polestar-4-suv/) | **38** | 36 | 0 | 74 | – |
 
 ### Polestar 4 Coupe: by delivery
 
-- **Slutten av desember 2026** (by 2026-12-20): 7 cars
+- **Slutten av desember 2026** (by 2026-12-21): 6 cars
   - Dual motor · Magnesium · 20" Aero · Prime: **2**
   - Dual motor · Magnesium · 20" Aero · Business: **1**
   - Dual motor · Magnesium · 21" Sport · Prime: **1**
-  - Dual motor · Space · 20" Aero · Business: **1**
   - Dual motor · Storm · 20" Aero · Business: **1**
   - Dual motor · Storm · 20" Aero · Prime: **1**
-- **Slutten av januar 2027** (by 2027-01-21): 4 cars — after deadline
+- **Slutten av januar 2027** (by 2027-01-22): 4 cars — after deadline
   - Rear motor · Electron · 20" Aero · Prime: **1**
   - Rear motor · Magnesium · 20" Aero · Prime: **1**
   - Rear motor · Snow · 20" Aero · Prime: **1**
@@ -24,16 +23,15 @@
 
 ### Polestar 4 SUV: by delivery
 
-- **Slutten av desember 2026** (by 2026-12-28): 38 cars
-  - Dual motor · Lightning · 20" Aero · Prime: **4**
-  - Dual motor · Snow · 20" Aero · Prime: **4**
+- **Slutten av desember 2026** (by 2026-12-29): 38 cars
+  - Dual motor · Lightning · 20" Aero · Prime: **5**
   - Dual motor · Stratus · 20" Aero · Prime: **4**
   - Dual motor · Stratus · 21" Plus · Prime: **4**
   - Dual motor · Lightning · 21" Plus · Prime: **3**
+  - Dual motor · Ozone · 20" Aero · Prime: **3**
+  - Dual motor · Snow · 20" Aero · Prime: **3**
   - Dual motor · Snow · 21" Plus · Prime: **3**
   - Dual motor · Space · 20" Aero · Prime: **3**
-  - Dual motor · Ozone · 20" Aero · Prime: **2**
-  - Dual motor · Aurora · 20" Aero · Prime: **1**
   - Dual motor · Lightning · 20" Aero · Business: **1**
   - Dual motor · Lightning · 22" Performance · Prime · Performance: **1**
   - Dual motor · Ozone · 21" Plus · Prime: **1**
@@ -48,9 +46,8 @@
   - Dual motor · Ozone · 20" Aero · Prime: **1**
   - Dual motor · Space · 20" Aero · Prime: **1**
   - Dual motor · Stratus · 20" Aero · Prime: **1**
-- **Slutten av januar 2027** (by 2027-01-21): 4 cars — after deadline
+- **Slutten av januar 2027** (by 2027-01-22): 3 cars — after deadline
   - Dual motor · Ozone · 20" Aero · Prime: **3**
-  - Dual motor · Lightning · 21" Plus · Prime: **1**
 - **Tidlig februar 2027** (by 2027-02-10): 24 cars — after deadline
   - Dual motor · Aurora · 20" Aero · Prime: **4**
   - Dual motor · Stratus · 20" Aero · Prime: **4**
@@ -73,5 +70,7 @@
   - Dual motor · Lightning · 20" Aero · Prime: **1**
   - Dual motor · Space · 20" Aero · Prime: **1**
   - Dual motor · Stratus · 22" Performance · Prime · Performance: **1**
+- **April 2027** (by 2027-04-26): 1 car — after deadline
+  - Dual motor · Ozone · 20" Aero · Prime: **1**
 
-Checked 2026-12-10T20:58:24.731Z.
+Checked 2026-12-11T22:03:57.191Z.
