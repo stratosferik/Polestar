@@ -59,7 +59,7 @@
   - Dual motor · Stratus · 20" Aero · Prime: **5**
   - Dual motor · Aurora · 20" Aero · Prime: **4**
   - Dual motor · Snow · 20" Aero · Prime: **3**
-  - Dual motor · Stratus · 22" Performance · Prime · Performance: **2**
+  - Dual motor · Snow · 21" Plus · Prime: **2**
   - Dual motor · Aurora · 21" Plus · Prime: **1**
   - Dual motor · Aurora · 22" Performance · Prime · Performance: **1**
   - Dual motor · Lightning · 20" Aero · Business: **1**
@@ -67,9 +67,9 @@
   - Dual motor · Lightning · 21" Plus · Prime: **1**
   - Dual motor · Ozone · 21" Plus · Prime: **1**
   - Dual motor · Ozone · 22" Performance · Prime · Performance: **1**
-  - Dual motor · Snow · 21" Plus · Prime: **1**
   - Dual motor · Space · 20" Aero · Prime: **1**
   - Dual motor · Stratus · 21" Plus · Prime: **1**
+  - Dual motor · Stratus · 22" Performance · Prime · Performance: **1**
 - **Tidlig mars 2027** (by 2027-03-03): 1 car — after deadline
   - Dual motor · Lightning · 20" Aero · Prime: **1**
 - **April 2027** (by 2027-04-26): 1 car — after deadline
@@ -77,4 +77,4 @@
 - **Mai 2027** (by 2027-05-10): 1 car — after deadline
   - Dual motor · Snow · 22" Performance · Prime · Performance: **1**
 
-Checked 2026-12-16T16:03:15.699Z.
+Checked 2026-12-16T23:28:33.610Z.
