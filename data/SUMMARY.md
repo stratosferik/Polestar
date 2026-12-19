@@ -76,4 +76,4 @@
 - **Mai 2027** (by 2027-05-10): 1 car — after deadline
   - Dual motor · Snow · 22" Performance · Prime · Performance: **1**
 
-Checked 2026-12-19T15:57:30.559Z.
+Checked 2026-12-19T20:19:47.331Z.
