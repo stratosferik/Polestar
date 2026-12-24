@@ -3,7 +3,7 @@
 | Model | Before deadline | After | Unknown | Total | Change |
 |---|---|---|---|---|---|
 | [Polestar 4 Coupe](https://www.polestar.com/no/stock-cars/polestar-4-coupe/) | **0** | 8 | 0 | 8 | – |
-| [Polestar 4 SUV](https://www.polestar.com/no/stock-cars/polestar-4-suv/) | **0** | 85 | 0 | 85 | – |
+| [Polestar 4 SUV](https://www.polestar.com/no/stock-cars/polestar-4-suv/) | **0** | 84 | 0 | 84 | – |
 
 ### Polestar 4 Coupe: by delivery
 
@@ -42,20 +42,19 @@
   - Dual motor · Stratus · 20" Aero · Business: **1**
 - **Slutten av januar 2027** (by 2027-01-29): 1 car — after deadline
   - Dual motor · Stratus · 20" Aero · Prime: **1**
-- **Tidlig februar 2027** (by 2027-02-11): 22 cars — after deadline
+- **Tidlig februar 2027** (by 2027-02-11): 21 cars — after deadline
   - Dual motor · Aurora · 20" Aero · Prime: **3**
   - Dual motor · Ozone · 20" Aero · Prime: **3**
-  - Dual motor · Snow · 20" Aero · Prime: **3**
   - Dual motor · Stratus · 20" Aero · Prime: **3**
+  - Dual motor · Snow · 20" Aero · Prime: **2**
   - Dual motor · Snow · 21" Plus · Prime: **2**
+  - Dual motor · Stratus · 22" Performance · Prime · Performance: **2**
   - Dual motor · Aurora · 21" Plus · Prime: **1**
   - Dual motor · Aurora · 22" Performance · Prime · Performance: **1**
   - Dual motor · Lightning · 20" Aero · Business: **1**
   - Dual motor · Lightning · 20" Aero · Prime: **1**
   - Dual motor · Lightning · 21" Plus · Prime: **1**
   - Dual motor · Ozone · 21" Plus · Prime: **1**
-  - Dual motor · Stratus · 21" Plus · Prime: **1**
-  - Dual motor · Stratus · 22" Performance · Prime · Performance: **1**
 - **Tidlig mars 2027** (by 2027-03-08): 14 cars — after deadline
   - Rear motor · Space · 20" Aero graphite · Prime: **6**
   - Rear motor · Lightning · 20" Aero graphite · Prime: **2**
@@ -70,4 +69,4 @@
 - **April 2027** (by 2027-04-26): 1 car — after deadline
   - Dual motor · Ozone · 20" Aero · Prime: **1**
 
-Checked 2026-12-24T12:34:42.832Z.
+Checked 2026-12-24T22:01:59.982Z.
