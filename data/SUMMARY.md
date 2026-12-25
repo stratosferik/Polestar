@@ -21,8 +21,8 @@
 
 ### Polestar 4 SUV: by delivery
 
-- **Tidlig januar 2027** (by 2027-01-12): 48 cars — after deadline
-  - Dual motor · Lightning · 20" Aero · Prime: **6**
+- **Tidlig januar 2027** (by 2027-01-12): 47 cars — after deadline
+  - Dual motor · Lightning · 20" Aero · Prime: **5**
   - Dual motor · Snow · 21" Plus · Prime: **5**
   - Dual motor · Snow · 20" Aero · Prime: **4**
   - Dual motor · Space · 20" Aero · Prime: **4**
@@ -57,11 +57,12 @@
   - Dual motor · Lightning · 21" Plus · Prime: **1**
   - Dual motor · Ozone · 21" Plus · Prime: **1**
   - Dual motor · Stratus · 21" Plus · Prime: **1**
-- **Tidlig mars 2027** (by 2027-03-08): 14 cars — after deadline
+- **Tidlig mars 2027** (by 2027-03-08): 15 cars — after deadline
   - Rear motor · Space · 20" Aero graphite · Prime: **6**
   - Rear motor · Lightning · 20" Aero graphite · Prime: **2**
   - Dual motor · Lightning · 20" Aero · Prime: **1**
   - Dual motor · Space · 20" Aero · Business: **1**
+  - Dual motor · Space · 20" Aero · Prime: **1**
   - Rear motor · Aurora · 20" Aero graphite · Prime: **1**
   - Rear motor · Lightning · 20" Aero graphite · Business: **1**
   - Rear motor · Lightning · 21" Plus · Prime: **1**
@@ -71,4 +72,4 @@
 - **April 2027** (by 2027-04-26): 1 car — after deadline
   - Dual motor · Ozone · 20" Aero · Prime: **1**
 
-Checked 2026-12-25T12:20:01.532Z.
+Checked 2026-12-25T21:59:33.814Z.
